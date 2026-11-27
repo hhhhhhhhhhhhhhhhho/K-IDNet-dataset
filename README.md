@@ -8,7 +8,7 @@ K-IDNet은 운전면허증·주민등록증·사업자등록증의 문서 인식
 실물 문서의 판·글꼴·코팅 반사를 실물과 비교한 수치로 맞추었으며, **이름·번호·주소는 모두 가짜 값이고 얼굴은 생성 모델로 만든 것**입니다.
 실존 인물의 개인정보는 들어 있지 않습니다.
 
-이 저장소에는 **샘플만** 담겨 있습니다. 전체 데이터셋과 생성기는 공개하지 않고 있으니, 필요하신 분은 [문의](#문의)해 주시기 바랍니다.
+이 저장소에는 샘플만 담겨 있습니다. 전체 데이터셋과 생성기는 공개하지 않고 있으니, 필요하신 분은 [문의](#문의)해 주시기 바랍니다.
 
 *K-IDNet is a synthetic dataset of Korean ID cards (driver's license, resident registration card) and business registration certificates for OCR and key-information extraction. All names, numbers and addresses are fake, and all faces are generated. This repository contains samples only. Please contact us if you would like access to the full dataset.*
 
